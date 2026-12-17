@@ -436,4 +436,4 @@ Science and Information Technology, Qena University**, academic year
 The network design, the FortiGate configuration and the AI module described
 above are the team's work.
 
-**My contribution (Osama Ahmed Fawzy):** the AI and data side, including the attack-detection model, and the two web pages (employee login and IP inspection).
+**My contribution (Osama Ahmed Fawzy):** the data and AI side, including the attack-detection model, and the dashboard and employee login pages.
